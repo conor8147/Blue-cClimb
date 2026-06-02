@@ -38,6 +38,9 @@ yarn-error.*
 
 app-example
 
+# local architecture decision log
+architecture.md
+
 # generated native folders
 /ios
 /android
